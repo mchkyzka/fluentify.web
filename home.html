@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page - After LOGIN</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #c6c3f7;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .navbar {
+      background-color: #3b367a;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    .navbar .logo {
+      display: flex;
+      align-items: center;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .navbar .logo img {
+      height: 60px;
+      margin-right: 10px;
+      border-radius: 5px;
+    }
+
+    .navbar button {
+      background-color: #c6c3f7;
+      color: black;
+      font-weight: bold;
+      border: 2px solid #2d2960;
+      padding: 8px 16px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .navbar button:hover {
+      background-color: #6732c4;
+    }
+
+    .content {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .content h1 {
+      font-size: 22px;
+      font-weight: bold;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <div class="logo">
+      <img src="img/logo_fluentify3.png" alt="Logo">
+    </div>
+    <button onclick="logout()">LOGOUT</button>
+  </div>
+
+  <div class="content">
+    <h1>WELCOME,<br> ANDA BERHASIL LOGIN!</h1>
+  </div>
+
+  <script>
+    function logout() {
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>
